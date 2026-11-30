@@ -50,14 +50,6 @@ Codes are not checked for expiry and are only periodically pruned, therefore cod
 
 Three Traveler S Guides and Two Cold Jokes<br />*Added Oct 5, 2026*
 
-### [`7S4AD2X35NE3`](https://hsr.hoyoverse.com/gift?code=7S4AD2X35NE3)
-
-100 Stellar Jade, 5 Refined Aether<br />*Added Sep 20, 2026*
-
-### [`KA5SV3FJM7WX`](https://hsr.hoyoverse.com/gift?code=KA5SV3FJM7WX)
-
-100 Stellar Jade, 50,000 Credit<br />*Added Sep 20, 2026*
-
 ### [`5S6ZHRWTDNJB`](https://hsr.hoyoverse.com/gift?code=5S6ZHRWTDNJB)
 
 60 Stellar Jade<br />*Added Aug 17, 2026*

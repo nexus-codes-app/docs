@@ -14,6 +14,10 @@ search_exclude: true
 Codes are not checked for expiry and are only periodically pruned, therefore codes listed here may no longer be valid.
 {: .fs-3 }
 
+### [`3BRINGER1202`](https://zenless.hoyoverse.com/redemption?code=3BRINGER1202)
+
+*Added Dec 1, 2026*
+
 ### [`LEVELUP34`](https://zenless.hoyoverse.com/redemption?code=LEVELUP34)
 
 Polychrome  20, Denny  2,222<br />*Added Nov 21, 2026*

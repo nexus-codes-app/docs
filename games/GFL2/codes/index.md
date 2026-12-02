@@ -14,6 +14,10 @@ search_exclude: true
 Codes are not checked for expiry and are only periodically pruned, therefore codes listed here may no longer be valid.
 {: .fs-3 }
 
+### [`FRF4LVVSWV`](https://nexus-codes.app/copy/?code=FRF4LVVSWV)
+
+*Added Dec 2, 2026*
+
 ### [`BKBJ7WXMD7`](https://nexus-codes.app/copy/?code=BKBJ7WXMD7)
 
 *Added Nov 19, 2026*

@@ -14,6 +14,10 @@ search_exclude: true
 Codes are not checked for expiry and are only periodically pruned, therefore codes listed here may no longer be valid.
 {: .fs-3 }
 
+### [`7B4VU9SSYEVT`](https://hsr.hoyoverse.com/gift?code=7B4VU9SSYEVT)
+
+Stellar Jade  50, Credit  10,000<br />*Added Dec 2, 2026*
+
 ### [`LUCKUP`](https://hsr.hoyoverse.com/gift?code=LUCKUP)
 
 *Added Dec 2, 2026*

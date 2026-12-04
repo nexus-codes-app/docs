@@ -14,6 +14,11 @@ search_exclude: true
 Codes are not checked for expiry and are only periodically pruned, therefore codes listed here may no longer be valid.
 {: .fs-3 }
 
+### [`FROSTKING`](https://nexus-codes.app/copy/?code=FROSTKING)
+
+Tatura Rimehide, Xp Brews, Silver and Ascension Potions  Expires September 1, 2027   New  
+**New Players Only**<br />*Added Dec 4, 2026*
+
 ### [`chickenwing`](https://nexus-codes.app/copy/?code=chickenwing)
 
 *Added Dec 4, 2026*

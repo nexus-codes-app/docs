@@ -14,6 +14,10 @@ search_exclude: true
 Codes are not checked for expiry and are only periodically pruned, therefore codes listed here may no longer be valid.
 {: .fs-3 }
 
+### [`RETURN2ZZZ`](https://zenless.hoyoverse.com/redemption?code=RETURN2ZZZ)
+
+*Added Dec 4, 2026*
+
 ### [`3BRINGER1202`](https://zenless.hoyoverse.com/redemption?code=3BRINGER1202)
 
 *Added Dec 1, 2026*

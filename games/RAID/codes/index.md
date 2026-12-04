@@ -14,6 +14,10 @@ search_exclude: true
 Codes are not checked for expiry and are only periodically pruned, therefore codes listed here may no longer be valid.
 {: .fs-3 }
 
+### [`chickenwing`](https://nexus-codes.app/copy/?code=chickenwing)
+
+*Added Dec 4, 2026*
+
 ### [`DR24`](https://nexus-codes.app/copy/?code=DR24)
 
 300k Silver, Energy Potion x1, 3 Day Xp Boost, 15x Xp Brews<br />*Added Nov 7, 2026*

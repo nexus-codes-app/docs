@@ -14,6 +14,22 @@ search_exclude: true
 Codes are not checked for expiry and are only periodically pruned, therefore codes listed here may no longer be valid.
 {: .fs-3 }
 
+### [`BDDXLL2RKD9S`](https://genshin.hoyoverse.com/en/gift?code=BDDXLL2RKD9S)
+
+Primogem  60, Adventurer S Experience  5<br />*Added Dec 4, 2026*
+
+### [`THEHEADMAID`](https://genshin.hoyoverse.com/en/gift?code=THEHEADMAID)
+
+x100 Primogems and x50,000 Mora<br />*Added Dec 4, 2026*
+
+### [`CRYOARCHONAFS`](https://genshin.hoyoverse.com/en/gift?code=CRYOARCHONAFS)
+
+x100 Primogems and x5 Hero S Wit<br />*Added Dec 4, 2026*
+
+### [`THEWORLDSHELOVES`](https://genshin.hoyoverse.com/en/gift?code=THEWORLDSHELOVES)
+
+x100 Primogems and x10 Mystic Enchancement Ore<br />*Added Dec 4, 2026*
+
 ### [`AZHGG7H2ZQZS`](https://genshin.hoyoverse.com/en/gift?code=AZHGG7H2ZQZS)
 
 Mora  10,000, Adventurer S Experience  10, Fine Enhancement Ore  5, Jueyun Chili Chicken  5, Stir Fried Fish Noodles  5<br />*Added Nov 25, 2026*

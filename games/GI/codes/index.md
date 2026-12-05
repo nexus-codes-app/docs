@@ -14,6 +14,10 @@ search_exclude: true
 Codes are not checked for expiry and are only periodically pruned, therefore codes listed here may no longer be valid.
 {: .fs-3 }
 
+### [`ANASTASYA`](https://genshin.hoyoverse.com/en/gift?code=ANASTASYA)
+
+Mora  20,000, Hero S Wit  2, Mystic Enhancement Ore  2<br />*Added Dec 4, 2026*
+
 ### [`BDDXLL2RKD9S`](https://genshin.hoyoverse.com/en/gift?code=BDDXLL2RKD9S)
 
 Primogem  60, Adventurer S Experience  5<br />*Added Dec 4, 2026*

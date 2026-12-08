@@ -90,10 +90,6 @@ x100 Primogems and x10 Mystic Enchancement Ore<br />*Added Oct 23, 2026*
 
 60 Primogems and Five Adventurer S Experience<br />*Added Oct 8, 2026*
 
-### [`OPERACOLLAB`](https://genshin.hoyoverse.com/en/gift?code=OPERACOLLAB)
-
-30 Primogems, Two Hero S Wit, and 20k Mora<br />*Added Sep 29, 2026*
-
 ### [`GENSHINGIFT`](https://genshin.hoyoverse.com/en/gift?code=GENSHINGIFT)
 
 50 Primogems and Three Hero S Wit  This Code Works Periodically<br />*Added Dec 27, 2024*

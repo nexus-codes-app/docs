@@ -66,10 +66,6 @@ Four Hoho Vacation Tickets<br />*Added Oct 27, 2026*
 
 500 Asterite, One Stamina Potion, and Four Hoho Vacation Tickets<br />*Added Oct 20, 2026*
 
-### [`BV8FVTZX6K`](https://nexus-codes.app/copy/?code=BV8FVTZX6K)
-
-500 Asterite, One Stamina Potion, and Four Hoho Vacation Tickets<br />*Added Sep 29, 2026*
-
 ### [`1N6PU7W6FL`](https://nexus-codes.app/copy/?code=1N6PU7W6FL)
 
 500 Asterite, One Stamina Potion, and Four Hoho Vacation Tickets<br />*Added Apr 14, 2026*

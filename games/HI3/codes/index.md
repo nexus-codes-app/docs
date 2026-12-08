@@ -14,6 +14,10 @@ search_exclude: true
 Codes are not checked for expiry and are only periodically pruned, therefore codes listed here may no longer be valid.
 {: .fs-3 }
 
+### [`SEEYOU2027`](https://nexus-codes.app/copy/?code=SEEYOU2027)
+
+*Added Dec 8, 2026*
+
 ### [`N61QCLK6JK`](https://nexus-codes.app/copy/?code=N61QCLK6JK)
 
 *Added Dec 7, 2026*

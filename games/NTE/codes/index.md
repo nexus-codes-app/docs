@@ -14,6 +14,18 @@ search_exclude: true
 Codes are not checked for expiry and are only periodically pruned, therefore codes listed here may no longer be valid.
 {: .fs-3 }
 
+### [`CRAZYPUKALAND`](https://nexus-codes.app/copy/?code=CRAZYPUKALAND)
+
+*Added Dec 9, 2026*
+
+### [`RVRomance`](https://nexus-codes.app/copy/?code=RVRomance)
+
+*Added Dec 9, 2026*
+
+### [`FINALE1223`](https://nexus-codes.app/copy/?code=FINALE1223)
+
+*Added Dec 9, 2026*
+
 ### [`CALLELYMS`](https://nexus-codes.app/copy/?code=CALLELYMS)
 
 *Added Nov 11, 2026*

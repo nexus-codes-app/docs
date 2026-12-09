@@ -30,10 +30,6 @@ an Exclusive Avatar Frame<br />*Added Oct 7, 2026*
 
 30 Annulith, Three Senior Hunter Guides, and 20k Fons<br />*Added Oct 7, 2026*
 
-### [`BLACKBIRDINNTE`](https://nexus-codes.app/copy/?code=BLACKBIRDINNTE)
-
-20 Heterogeneous Units, 30k Beetle Coins, and 10k Fons<br />*Added Sep 30, 2026*
-
 ### [`COMEBACK`](https://nexus-codes.app/copy/?code=COMEBACK)
 
 One Fabricated Dice<br />*Added Aug 5, 2026*

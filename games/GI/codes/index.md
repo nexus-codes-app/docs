@@ -14,6 +14,10 @@ search_exclude: true
 Codes are not checked for expiry and are only periodically pruned, therefore codes listed here may no longer be valid.
 {: .fs-3 }
 
+### [`GS73XIABBB`](https://genshin.hoyoverse.com/en/gift?code=GS73XIABBB)
+
+Mora  30,000, Hero S Wit  3, Mystic Enhancement Ore  5<br />*Added Dec 10, 2026*
+
 ### [`GS73XOQOTQ`](https://genshin.hoyoverse.com/en/gift?code=GS73XOQOTQ)
 
 Mora  30,000, Hero S Wit  3, Mystic Enhancement Ore  5<br />*Added Dec 9, 2026*

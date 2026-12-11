@@ -14,6 +14,18 @@ search_exclude: true
 Codes are not checked for expiry and are only periodically pruned, therefore codes listed here may no longer be valid.
 {: .fs-3 }
 
+### [`HT4DV8SBYFTB`](https://hsr.hoyoverse.com/gift?code=HT4DV8SBYFTB)
+
+*Added Dec 11, 2026*
+
+### [`7SLDDQTSZESF`](https://hsr.hoyoverse.com/gift?code=7SLDDQTSZESF)
+
+*Added Dec 11, 2026*
+
+### [`4A5DU8BBHXT3`](https://hsr.hoyoverse.com/gift?code=4A5DU8BBHXT3)
+
+*Added Dec 11, 2026*
+
 ### [`7B4VU9SSYEVT`](https://hsr.hoyoverse.com/gift?code=7B4VU9SSYEVT)
 
 Stellar Jade  50, Credit  10,000<br />*Added Dec 2, 2026*

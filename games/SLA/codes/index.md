@@ -14,6 +14,22 @@ search_exclude: true
 Codes are not checked for expiry and are only periodically pruned, therefore codes listed here may no longer be valid.
 {: .fs-3 }
 
+### [`MONARCH0FFANGS`](https://nexus-codes.app/copy/?code=MONARCH0FFANGS)
+
+Free In Game Rewards<br />*Added Dec 11, 2026*
+
+### [`Dianamite`](https://nexus-codes.app/copy/?code=Dianamite)
+
+Free In Game Rewards<br />*Added Dec 11, 2026*
+
+### [`4D4N_M0N4RCH`](https://nexus-codes.app/copy/?code=4D4N_M0N4RCH)
+
+Free In Game Rewards<br />*Added Dec 11, 2026*
+
+### [`Hoppychuseok`](https://nexus-codes.app/copy/?code=Hoppychuseok)
+
+Free In Game Rewards<br />*Added Dec 11, 2026*
+
 ### [`0604_UPD4TE`](https://nexus-codes.app/copy/?code=0604_UPD4TE)
 
 Five Artifacts Enhancement Reset Tickets, 500 Artifact Enhancement Chip I, and 200 Artifact Enhancement Chip Ii<br />*Added Jun 12, 2026*

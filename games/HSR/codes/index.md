@@ -14,6 +14,26 @@ search_exclude: true
 Codes are not checked for expiry and are only periodically pruned, therefore codes listed here may no longer be valid.
 {: .fs-3 }
 
+### [`MALSV2F247FP`](https://hsr.hoyoverse.com/gift?code=MALSV2F247FP)
+
+Stellar Jade  100, Refined Aether  4<br />*Added Dec 11, 2026*
+
+### [`7S4AD2X35NE3`](https://hsr.hoyoverse.com/gift?code=7S4AD2X35NE3)
+
+Stellar Jade  100, Traveler S Guide  5<br />*Added Dec 11, 2026*
+
+### [`KA5SV3FJM7WX`](https://hsr.hoyoverse.com/gift?code=KA5SV3FJM7WX)
+
+Stellar Jade  100, Credit  50,000<br />*Added Dec 11, 2026*
+
+### [`REDVELVETFR1`](https://hsr.hoyoverse.com/gift?code=REDVELVETFR1)
+
+*Added Dec 11, 2026*
+
+### [`2026HYFXOXO`](https://hsr.hoyoverse.com/gift?code=2026HYFXOXO)
+
+*Added Dec 11, 2026*
+
 ### [`HT4DV8SBYFTB`](https://hsr.hoyoverse.com/gift?code=HT4DV8SBYFTB)
 
 *Added Dec 11, 2026*

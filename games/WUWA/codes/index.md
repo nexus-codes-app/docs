@@ -14,6 +14,18 @@ search_exclude: true
 Codes are not checked for expiry and are only periodically pruned, therefore codes listed here may no longer be valid.
 {: .fs-3 }
 
+### [`MECHREADY`](https://nexus-codes.app/copy/?code=MECHREADY)
+
+Astrite  100, Premium Tuner  20, Advanced Sealed Tube  5<br />*Added Dec 11, 2026*
+
+### [`NEWFEDERATION`](https://nexus-codes.app/copy/?code=NEWFEDERATION)
+
+Astrite  100, Premium Resonance Potion  3, Advanced Revival Inhaler  2<br />*Added Dec 11, 2026*
+
+### [`CHAPTEROFTHEYEAR`](https://nexus-codes.app/copy/?code=CHAPTEROFTHEYEAR)
+
+Astrite  100, Premium Enclosure Tank Iii  2, Shell Credit  40000<br />*Added Dec 11, 2026*
+
 ### [`TRAINOFSOULS`](https://nexus-codes.app/copy/?code=TRAINOFSOULS)
 
 100 Astrite, Three Premium Resonance Potions, and Two Advanced Revival Inhalers<br />*Added Nov 6, 2026*

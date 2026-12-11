@@ -1,5 +1,20 @@
 [
   {
+    "code": "MECHREADY",
+    "rewards": "Astrite  100, Premium Tuner  20, Advanced Sealed Tube  5",
+    "date": "2026-12-11T13:00:08.580Z"
+  },
+  {
+    "code": "NEWFEDERATION",
+    "rewards": "Astrite  100, Premium Resonance Potion  3, Advanced Revival Inhaler  2",
+    "date": "2026-12-11T12:30:10.146Z"
+  },
+  {
+    "code": "CHAPTEROFTHEYEAR",
+    "rewards": "Astrite  100, Premium Enclosure Tank Iii  2, Shell Credit  40000",
+    "date": "2026-12-11T12:30:10.146Z"
+  },
+  {
     "code": "TRAINOFSOULS",
     "rewards": "100 Astrite, Three Premium Resonance Potions, and Two Advanced Revival Inhalers",
     "date": "2026-11-06T13:00:04.095Z"

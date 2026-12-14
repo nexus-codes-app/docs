@@ -14,6 +14,10 @@ search_exclude: true
 Codes are not checked for expiry and are only periodically pruned, therefore codes listed here may no longer be valid.
 {: .fs-3 }
 
+### [`KYKCS7QMXM`](https://nexus-codes.app/copy/?code=KYKCS7QMXM)
+
+*Added Dec 14, 2026*
+
 ### [`XMFDN5BP`](https://nexus-codes.app/copy/?code=XMFDN5BP)
 
 *Added Dec 12, 2026*

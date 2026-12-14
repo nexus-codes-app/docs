@@ -82,10 +82,6 @@ Stellar Jade  50, Credit  10,000<br />*Added Dec 2, 2026*
 
 50 Stellar Jade and 10k Credits<br />*Added Oct 26, 2026*
 
-### [`RT4BPNA8FBS3`](https://hsr.hoyoverse.com/gift?code=RT4BPNA8FBS3)
-
-50 Stellar Jade and 10k Credits<br />*Added Oct 5, 2026*
-
 ### [`PEARLAPPRAISE`](https://hsr.hoyoverse.com/gift?code=PEARLAPPRAISE)
 
 Three Traveler S Guides and Two Cold Jokes<br />*Added Oct 5, 2026*

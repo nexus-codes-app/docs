@@ -38,10 +38,6 @@ Annulith  60, Floe Cinema Ticket  2<br />*Added Nov 7, 2026*
 
 an Exclusive Avatar Frame<br />*Added Oct 7, 2026*
 
-### [`WONDERLOGGIFT`](https://nexus-codes.app/copy/?code=WONDERLOGGIFT)
-
-30 Annulith, Three Senior Hunter Guides, and 20k Fons<br />*Added Oct 7, 2026*
-
 ### [`COMEBACK`](https://nexus-codes.app/copy/?code=COMEBACK)
 
 One Fabricated Dice<br />*Added Aug 5, 2026*

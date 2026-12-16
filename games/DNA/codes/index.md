@@ -14,6 +14,22 @@ search_exclude: true
 Codes are not checked for expiry and are only periodically pruned, therefore codes listed here may no longer be valid.
 {: .fs-3 }
 
+### [`DENAABINIJI`](https://nexus-codes.app/copy/?code=DENAABINIJI)
+
+20000 Coins, 2 Commission Manual  Volume I, and 200 Carmine Globule<br />*Added Dec 15, 2026*
+
+### [`DNALIVE`](https://nexus-codes.app/copy/?code=DNALIVE)
+
+10000 Coins, 2 Commission Manual  Volume I, and 1 Basic Weapon Component  Blade<br />*Added Dec 15, 2026*
+
+### [`DNAGLOBAL`](https://nexus-codes.app/copy/?code=DNAGLOBAL)
+
+20000 Coins, 10 Combat Melody I, and 20 Phoxene<br />*Added Dec 15, 2026*
+
+### [`OMEKJA`](https://nexus-codes.app/copy/?code=OMEKJA)
+
+Free Rewards<br />*Added Dec 15, 2026*
+
 ### [`WILLBENEATHTHEWINGS`](https://nexus-codes.app/copy/?code=WILLBENEATHTHEWINGS)
 
 150 Phoxene, 1000 Carmine Globule<br />*Added Jun 28, 2026*

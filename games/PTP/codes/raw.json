@@ -1,1 +1,82 @@
-[]
+[
+  {
+    "code": "PTPL1204LIFESIM",
+    "rewards": "100x Dough  10x Broken Wood  8x Stone",
+    "date": "2026-12-15T22:30:23.099Z"
+  },
+  {
+    "code": "PTPL1204MUFFIN",
+    "rewards": "100x Dough  10x Broken Wood",
+    "date": "2026-12-15T22:30:23.099Z"
+  },
+  {
+    "code": "PTPL1204SMURFS",
+    "rewards": "100x Dough  10x Flamewood",
+    "date": "2026-12-15T22:30:23.099Z"
+  },
+  {
+    "code": "PTPL1204CHIITAN",
+    "rewards": "100x Dough  2x Quartz",
+    "date": "2026-12-15T22:30:23.099Z"
+  },
+  {
+    "code": "PTPL1204LOOPY",
+    "rewards": "100x Dough  2x Iron Ore",
+    "date": "2026-12-15T22:30:23.099Z"
+  },
+  {
+    "code": "PTPL1204MIRALA",
+    "rewards": "100x Dough  10x Broken Wood",
+    "date": "2026-12-15T22:30:23.099Z"
+  },
+  {
+    "code": "PTPL1204WINX",
+    "rewards": "100x Dough  10x Raw Timber",
+    "date": "2026-12-15T22:30:23.099Z"
+  },
+  {
+    "code": "PTPL1204PLANET",
+    "rewards": "100x Dough  10x Broken Seashell",
+    "date": "2026-12-15T22:30:23.099Z"
+  },
+  {
+    "code": "PTPL1204GA",
+    "rewards": "100x Dough  10x Broken Wood  8x Stone",
+    "date": "2026-12-15T22:30:23.099Z"
+  },
+  {
+    "code": "CUPTPL1204",
+    "rewards": "100x Dough  1x Quartz  10x Stone",
+    "date": "2026-12-15T22:30:23.099Z"
+  },
+  {
+    "code": "PTPL1204",
+    "rewards": "10x Curio Sea Whistle",
+    "date": "2026-12-15T22:30:23.099Z"
+  },
+  {
+    "code": "EB6BZW2FK4YV",
+    "rewards": "1x Sea Whistle  60x Lucasprout",
+    "date": "2026-12-15T22:30:23.099Z"
+  },
+  {
+    "code": "8BPTGJZNWM8Z",
+    "rewards": "50x Dough",
+    "date": "2026-12-15T22:30:23.099Z"
+  },
+  {
+    "code": "PTPLCOZYGIFT",
+    "rewards": "5x Curio Sea Whistle",
+    "date": "2026-12-15T22:30:23.099Z"
+  },
+  {
+    "code": "PTPL1204COZY",
+    "rewards": "60x Lucasprout",
+    "date": "2026-12-15T22:30:23.099Z"
+  },
+  {
+    "code": "PTPL1204LIFE3",
+    "rewards": "3x Quartz",
+    "date": "2026-12-15T22:30:23.099Z"
+  }
+]

@@ -14,6 +14,10 @@ search_exclude: true
 Codes are not checked for expiry and are only periodically pruned, therefore codes listed here may no longer be valid.
 {: .fs-3 }
 
+### [`AMONGSNEZHNAYA`](https://genshin.hoyoverse.com/en/gift?code=AMONGSNEZHNAYA)
+
+*Added Dec 16, 2026*
+
 ### [`TSARITSASCALLTOARMS`](https://genshin.hoyoverse.com/en/gift?code=TSARITSASCALLTOARMS)
 
 Primogem  40, Mora  20,000, Hero S Wit  3<br />*Added Dec 16, 2026*

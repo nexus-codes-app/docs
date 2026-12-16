@@ -14,6 +14,30 @@ search_exclude: true
 Codes are not checked for expiry and are only periodically pruned, therefore codes listed here may no longer be valid.
 {: .fs-3 }
 
+### [`QPJSNY`](https://nexus-codes.app/copy/?code=QPJSNY)
+
+Secret Letter Clue x30 ,  Carmine Globule x200 ,  Coin x30000<br />*Added Dec 16, 2026*
+
+### [`SPECIALLIVE`](https://nexus-codes.app/copy/?code=SPECIALLIVE)
+
+Phoxene x 450 ,  Carmine Globule x 3000 ,  Weapon Manual Iii x 10 ,  Combat Melody Iii ,  Coin x 300k<br />*Added Dec 16, 2026*
+
+### [`DNAPARTYTOGETHER`](https://nexus-codes.app/copy/?code=DNAPARTYTOGETHER)
+
+Secret Letter Clues x20 ,  Carmine Globule x 3000 ,  Commission Manual Iii x5 ,  Combat Melody Iii x5<br />*Added Dec 16, 2026*
+
+### [`TOWARDSTHEDAWN`](https://nexus-codes.app/copy/?code=TOWARDSTHEDAWN)
+
+Phoxene x 450 ,  Carmine Globule x 3000 ,  Weapon Manual Iii x 10 ,  Combat Melody Iii ,  Coin x 300k<br />*Added Dec 16, 2026*
+
+### [`WHERETHEWHISTLECALLS`](https://nexus-codes.app/copy/?code=WHERETHEWHISTLECALLS)
+
+Phoxene x 450 , Carmine Globule x 3000 , Weapon Manual Iii x 10 , Combat Melody Iii x10 , Coin x 300k<br />*Added Dec 16, 2026*
+
+### [`DNAUNFILTERED`](https://nexus-codes.app/copy/?code=DNAUNFILTERED)
+
+Carmine Globule x 3000 , Weapon Manual Iii x 10 , Combat Melody Iii x10 , Commission Manual Iii x 5<br />*Added Dec 16, 2026*
+
 ### [`DENAABINIJI`](https://nexus-codes.app/copy/?code=DENAABINIJI)
 
 20000 Coins, 2 Commission Manual  Volume I, and 200 Carmine Globule<br />*Added Dec 15, 2026*

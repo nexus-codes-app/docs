@@ -14,6 +14,10 @@ search_exclude: true
 Codes are not checked for expiry and are only periodically pruned, therefore codes listed here may no longer be valid.
 {: .fs-3 }
 
+### [`ULBBS93Q1I7R`](https://genshin.hoyoverse.com/en/gift?code=ULBBS93Q1I7R)
+
+*Added Dec 16, 2026*
+
 ### [`AMONGSNEZHNAYA`](https://genshin.hoyoverse.com/en/gift?code=AMONGSNEZHNAYA)
 
 *Added Dec 16, 2026*

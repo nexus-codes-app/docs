@@ -14,6 +14,11 @@ search_exclude: true
 Codes are not checked for expiry and are only periodically pruned, therefore codes listed here may no longer be valid.
 {: .fs-3 }
 
+### [`MERC`](https://nexus-codes.app/copy/?code=MERC)
+
+Sachi and Other Rewards  Expires March 9, 2027   New  
+**New Players Only**<br />*Added Dec 16, 2026*
+
 ### [`FROSTKING`](https://nexus-codes.app/copy/?code=FROSTKING)
 
 Tatura Rimehide, Xp Brews, Silver and Ascension Potions  Expires September 1, 2027   New  

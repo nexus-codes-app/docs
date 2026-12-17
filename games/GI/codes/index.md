@@ -102,14 +102,6 @@ x100 Primogems and x5 Hero S Wit<br />*Added Oct 23, 2026*
 
 x100 Primogems and x10 Mystic Enchancement Ore<br />*Added Oct 23, 2026*
 
-### [`6LS3F3LS5K87`](https://genshin.hoyoverse.com/en/gift?code=6LS3F3LS5K87)
-
-20 Primogems and 60 Geodes Of Replication<br />*Added Oct 8, 2026*
-
-### [`NEEIJB764CA3`](https://genshin.hoyoverse.com/en/gift?code=NEEIJB764CA3)
-
-60 Primogems and Five Adventurer S Experience<br />*Added Oct 8, 2026*
-
 ### [`GENSHINGIFT`](https://genshin.hoyoverse.com/en/gift?code=GENSHINGIFT)
 
 50 Primogems and Three Hero S Wit  This Code Works Periodically<br />*Added Dec 27, 2024*

@@ -14,6 +14,10 @@ search_exclude: true
 Codes are not checked for expiry and are only periodically pruned, therefore codes listed here may no longer be valid.
 {: .fs-3 }
 
+### [`9T7BHKY6WLQD`](https://planet.hoyoverse.com/en-us/redeem?code=9T7BHKY6WLQD)
+
+Dough  50<br />*Added Dec 18, 2026*
+
 ### [`PTPL1204LIFESIM`](https://planet.hoyoverse.com/en-us/redeem?code=PTPL1204LIFESIM)
 
 100x Dough  10x Broken Wood  8x Stone<br />*Added Dec 15, 2026*

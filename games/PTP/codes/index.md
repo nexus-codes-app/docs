@@ -14,6 +14,10 @@ search_exclude: true
 Codes are not checked for expiry and are only periodically pruned, therefore codes listed here may no longer be valid.
 {: .fs-3 }
 
+### [`NEW!9T7BHKY6WLQD`](https://planet.hoyoverse.com/en-us/redeem?code=NEW!9T7BHKY6WLQD)
+
+50x Dough<br />*Added Dec 18, 2026*
+
 ### [`9T7BHKY6WLQD`](https://planet.hoyoverse.com/en-us/redeem?code=9T7BHKY6WLQD)
 
 Dough  50<br />*Added Dec 18, 2026*
